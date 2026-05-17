@@ -1,0 +1,911 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Fredoka+One&display=swap');
+
+:root {
+  --lego-red:     #E3000B;
+  --lego-yellow:  #FFD700;
+  --lego-blue:    #006CB7;
+  --lego-green:   #00A650;
+  --lego-orange:  #FF6B00;
+  --lego-dark:    #1A1A2E;
+  --lego-light:   #FFF9E6;
+  --lego-gray:    #F5F5F5;
+  --lego-white:   #FFFFFF;
+
+  --shadow-soft:  0 4px 20px rgba(0,0,0,0.1);
+  --shadow-hard:  4px 4px 0px rgba(0,0,0,0.25);
+  --radius:       16px;
+  --radius-sm:    10px;
+
+  --font-main:    'Nunito', sans-serif;
+  --font-display: 'Fredoka One', cursive;
+
+  --transition:   all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--lego-light);
+  color: var(--lego-dark);
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+img { max-width: 100%; display: block; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--lego-gray); }
+::-webkit-scrollbar-thumb { background: var(--lego-red); border-radius: 4px; }
+
+.navbar {
+  background: var(--lego-red);
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  box-shadow: 0 4px 0 var(--lego-dark);
+  flex-wrap: wrap;
+}
+
+@media (max-width: 991px) {
+  .navbar .navbar-collapse .d-flex {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0 16px;
+    gap: 8px;
+  }
+
+  .navbar .navbar-collapse .btn-cart-nav {
+    width: 100%;
+    text-align: left;
+  }
+
+  #navUserSection {
+    width: 100%;
+  }
+
+  #navUserSection .btn-lego,
+  #navUserSection .dropdown {
+    width: 100%;
+  }
+
+  #navUserSection .dropdown-toggle {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+.navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--lego-yellow) !important;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 0 var(--lego-dark);
+}
+
+.navbar .navbar-brand .icon {
+  width: 42px;
+  height: 42px;
+}
+
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--lego-white) !important;
+  font-weight: 700;
+  font-size: 15.2px;
+  padding: 8px 12.8px !important;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.navbar .nav-link:hover {
+  background: rgba(255,255,255,0.2);
+  color: var(--lego-yellow) !important;
+  transform: translateY(-2px);
+}
+
+.navbar .nav-link .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.cart-badge {
+  background: var(--lego-yellow);
+  color: var(--lego-dark);
+  font-size: 10.4px;
+  font-weight: 900;
+  padding: 2px 6px;
+  border-radius: 99px;
+  border: 2px solid var(--lego-dark);
+}
+
+.dropdown-menu {
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-hard);
+}
+.dropdown-item { font-weight: 600; }
+.dropdown-item:hover { background: var(--lego-yellow); }
+
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  border-bottom: 5px solid var(--lego-dark);
+}
+
+.carousel-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-slide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,0,0,0.55) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.carousel-content {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  color: var(--lego-white);
+  max-width: 480px;
+}
+
+.carousel-content .tag {
+  background: var(--lego-yellow);
+  color: var(--lego-dark);
+  font-weight: 900;
+  font-size: 12.8px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  display: inline-block;
+  margin-bottom: 12.8px;
+  border: 2px solid var(--lego-dark);
+}
+
+.carousel-content h1 {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 1.1;
+  text-shadow: 3px 3px 0 var(--lego-dark);
+  margin-bottom: 16px;
+}
+
+.carousel-content p {
+  font-size: 16px;
+  font-weight: 600;
+  opacity: 0.92;
+  margin-bottom: 24px;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: var(--lego-yellow);
+  border: 3px solid var(--lego-dark);
+  border-radius: 50%;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20.8px;
+  color: var(--lego-dark);
+  box-shadow: var(--shadow-hard);
+  transition: var(--transition);
+}
+
+.carousel-btn:hover { transform: translateY(-50%) scale(1.1); }
+.carousel-btn.prev { left: 24px; }
+.carousel-btn.next { right: 24px; }
+
+.carousel-dots {
+  position: absolute;
+  bottom: 19.2px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 10;
+}
+
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.5);
+  border: 2px solid var(--lego-dark);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.carousel-dot.active {
+  background: var(--lego-yellow);
+  transform: scale(1.3);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 35.2px;
+  color: var(--lego-dark);
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--lego-yellow);
+  border-radius: 3px;
+}
+
+.filter-section {
+  background: var(--lego-white);
+  padding: 32px 0;
+  border-bottom: 3px solid var(--lego-dark);
+}
+
+.filter-btn {
+  border: 3px solid var(--lego-dark) !important;
+  border-radius: 99px !important;
+  font-weight: 800 !important;
+  font-size: 13.6px !important;
+  padding: 8px 20px !important;
+  transition: var(--transition) !important;
+  background: var(--lego-white) !important;
+  color: var(--lego-dark) !important;
+  box-shadow: 3px 3px 0 var(--lego-dark);
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background: var(--lego-yellow) !important;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--lego-dark) !important;
+}
+
+.product-card {
+  background: var(--lego-white);
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-hard);
+  transition: var(--transition);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0 var(--lego-dark);
+}
+
+.product-card .card-img-top {
+  height: 220px;
+  object-fit: contain;
+  background: var(--lego-white);
+  padding: 16px;
+  border-bottom: 3px solid var(--lego-dark);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.product-card .card-body {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-category {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 900;
+  padding: 2px 10px;
+  border-radius: 99px;
+  margin-bottom: 8px;
+  border: 2px solid var(--lego-dark);
+}
+
+.cat-City       { background: #E8F4FD; color: var(--lego-blue); }
+.cat-Technic    { background: #FFF3E0; color: var(--lego-orange); }
+.cat-Harry { background: #F3E5F5; color: #7B1FA2; }
+.cat-Star       { background: #FFF8E1; color: #F57F17; }
+.cat-Creator    { background: #E8F5E9; color: var(--lego-green); }
+.cat-Minecraft  { background: #E8F5E9; color: #2E7D32; }
+.cat-Duplo      { background: #FCE4EC; color: #C62828; }
+.cat-Architecture { background: #ECEFF1; color: #37474F; }
+.cat-Friends    { background: #FCE4EC; color: #AD1457; }
+.cat-Ninjago    { background: #FFF3E0; color: #E65100; }
+
+.product-card h5 {
+  font-weight: 800;
+  font-size: 15.2px;
+  line-height: 1.3;
+  flex: 1;
+}
+
+.product-price {
+  font-family: var(--font-display);
+  font-size: 22.4px;
+  color: var(--lego-red);
+}
+
+.product-pieces {
+  font-size: 12.5px;
+  color: #888;
+  font-weight: 600;
+}
+
+.stars { color: var(--lego-yellow); font-size: 13.6px; }
+
+.btn-add-cart {
+  background: var(--lego-red);
+  color: var(--lego-white);
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius-sm);
+  font-weight: 800;
+  padding: 8px;
+  width: 100%;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 3px 3px 0 var(--lego-dark);
+  font-family: var(--font-main);
+  font-size: 14.4px;
+}
+
+.btn-add-cart:hover {
+  background: var(--lego-dark);
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0 var(--lego-red);
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 64px;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.spinner-lego {
+  width: 60px;
+  height: 60px;
+  border: 6px solid var(--lego-yellow);
+  border-top-color: var(--lego-red);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1050;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.cart-overlay.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -420px;
+  width: 420px;
+  max-width: 100vw;
+  height: 100vh;
+  background: var(--lego-white);
+  border-left: 4px solid var(--lego-dark);
+  z-index: 1051;
+  transition: right 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  display: flex;
+  flex-direction: column;
+  box-shadow: -8px 0 30px rgba(0,0,0,0.15);
+}
+
+.cart-sidebar.open { right: 0; }
+
+.cart-header {
+  background: var(--lego-red);
+  color: var(--lego-white);
+  padding: 19.2px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--lego-dark);
+}
+
+.cart-header h5 {
+  font-family: var(--font-display);
+  font-size: 22.4px;
+  margin: 0;
+}
+
+.btn-close-cart {
+  background: var(--lego-yellow);
+  border: 2px solid var(--lego-dark);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--lego-dark);
+  transition: var(--transition);
+}
+
+.btn-close-cart:hover { transform: rotate(90deg) scale(1.1); }
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 16px;
+  border: 2px solid var(--lego-dark);
+  border-radius: var(--radius-sm);
+  margin-bottom: 12.8px;
+  background: var(--lego-gray);
+}
+
+.cart-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  background: var(--lego-white);
+  border: 2px solid var(--lego-dark);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.cart-item-info { flex: 1; }
+.cart-item-name { font-weight: 800; font-size: 13.6px; line-height: 1.3; }
+.cart-item-price { color: var(--lego-red); font-weight: 700; font-size: 14.4px; }
+
+.qty-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.qty-btn {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--lego-dark);
+  border-radius: 6px;
+  background: var(--lego-yellow);
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.qty-btn:hover { transform: scale(1.15); }
+
+.qty-value {
+  font-weight: 900;
+  font-size: 16px;
+  min-width: 24px;
+  text-align: center;
+}
+
+.btn-remove-item {
+  background: none;
+  border: none;
+  color: var(--lego-red);
+  font-size: 19.2px;
+  cursor: pointer;
+  padding: 4px;
+  transition: var(--transition);
+}
+
+.btn-remove-item:hover { transform: scale(1.3); }
+
+.cart-footer {
+  padding: 19.2px 24px;
+  border-top: 3px solid var(--lego-dark);
+  background: var(--lego-yellow);
+}
+
+.cart-total {
+  font-family: var(--font-display);
+  font-size: 24px;
+  color: var(--lego-dark);
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-checkout {
+  display: block;
+  width: 100%;
+  background: var(--lego-red);
+  color: var(--lego-white);
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  transition: var(--transition);
+  box-shadow: 4px 4px 0 var(--lego-dark);
+  font-family: var(--font-main);
+}
+
+.btn-checkout:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--lego-dark);
+}
+
+.toast-container-custom {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 12.8px;
+}
+
+.toast-custom {
+  background: var(--lego-dark);
+  color: var(--lego-white);
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  border: 3px solid var(--lego-yellow);
+  font-weight: 700;
+  font-size: 14.4px;
+  box-shadow: var(--shadow-hard);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  animation: slideIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  max-width: 320px;
+}
+
+.toast-custom.success { border-color: var(--lego-green); }
+.toast-custom.error { border-color: var(--lego-red); }
+
+@keyframes slideIn {
+  from { transform: translateX(120%); opacity: 0; }
+  to   { transform: translateX(0); opacity: 1; }
+}
+
+.features-section {
+  background: var(--lego-yellow);
+  border-top: 4px solid var(--lego-dark);
+  border-bottom: 4px solid var(--lego-dark);
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.feature-icon {
+  font-size: 40px;
+  flex-shrink: 0;
+}
+
+.feature-item h6 {
+  font-weight: 900;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+
+.feature-item p {
+  font-size: 13.1px;
+  font-weight: 600;
+  opacity: 0.75;
+  margin: 0;
+}
+
+.form-section {
+  background: var(--lego-white);
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-hard);
+  padding: 32px;
+}
+
+.form-control, .form-select {
+  border: 3px solid var(--lego-dark) !important;
+  border-radius: var(--radius-sm) !important;
+  font-weight: 600 !important;
+  padding: 10px 14px !important;
+  transition: box-shadow 0.2s !important;
+  font-family: var(--font-main) !important;
+}
+
+.form-control:focus, .form-select:focus {
+  box-shadow: 4px 4px 0 var(--lego-yellow) !important;
+  border-color: var(--lego-red) !important;
+  outline: none !important;
+}
+
+.form-control.is-invalid, .form-select.is-invalid {
+  border-color: var(--lego-red) !important;
+  background-image: none !important;
+}
+
+.form-control.is-valid, .form-select.is-valid {
+  border-color: var(--lego-green) !important;
+  background-image: none !important;
+}
+
+.invalid-feedback {
+  font-weight: 700 !important;
+  font-size: 12.8px !important;
+  color: var(--lego-red) !important;
+}
+
+.valid-feedback {
+  font-weight: 700;
+  font-size: 12.8px;
+  color: var(--lego-green);
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+button .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.btn-lego {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--lego-red);
+  color: var(--lego-white);
+  border: 3px solid var(--lego-dark);
+  border-radius: var(--radius-sm);
+  font-weight: 800;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 4px 4px 0 var(--lego-dark);
+  font-family: var(--font-main);
+  font-size: 15.2px;
+  text-align: center;
+}
+
+.btn-lego:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--lego-dark);
+  color: var(--lego-white);
+}
+
+.btn-lego .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.btn-lego-yellow {
+  background: var(--lego-yellow);
+  color: var(--lego-dark);
+}
+
+.btn-lego-yellow:hover { color: var(--lego-dark); }
+
+.btn-lego-blue {
+  background: var(--lego-blue);
+  color: var(--lego-white);
+}
+
+footer {
+  background: var(--lego-dark);
+  color: var(--lego-white);
+  border-top: 5px solid var(--lego-yellow);
+}
+
+footer .footer-brand {
+  font-family: var(--font-display);
+  font-size: 32px;
+  color: var(--lego-yellow);
+  text-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+}
+
+footer h6 {
+  font-weight: 800;
+  color: var(--lego-yellow);
+  font-size: 14.4px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+footer a {
+  color: rgba(255,255,255,0.75);
+  font-weight: 600;
+  font-size: 14.4px;
+  transition: color 0.2s;
+}
+
+footer a:hover { color: var(--lego-yellow); }
+
+.footer-bottom {
+  background: rgba(0,0,0,0.3);
+  padding: 16px;
+  text-align: center;
+  font-size: 12.8px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.5);
+  border-top: 2px solid rgba(255,255,255,0.1);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 48px;
+  color: #888;
+}
+
+.empty-state .empty-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+}
+
+.empty-state p {
+  font-weight: 700;
+  font-size: 17.6px;
+}
+
+@media (max-width: 992px) {
+  .carousel-content h1 { font-size: 35.2px; }
+
+  .features-section .row > div { border-right: none !important; }
+  .features-section .row > div:nth-child(odd) {
+    border-right: 2px solid var(--lego-dark) !important;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero-carousel { height: 320px; }
+  .carousel-content { left: 5%; max-width: 80%; }
+  .carousel-content h1 { font-size: 25.6px; }
+  .carousel-content p  { display: none; }
+  .carousel-content .tag { font-size: 11.2px; }
+
+  .cart-sidebar { width: 100%; right: -100%; }
+
+  .section-title { font-size: 24px; }
+
+  .product-card .card-img-top { height: 160px; }
+  .product-card h5 { font-size: 13.6px; }
+  .product-price { font-size: 17.6px; }
+  .btn-add-cart { font-size: 12.8px; padding: 6px; }
+
+  .filter-section .d-flex {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    padding-bottom: 8px;
+    justify-content: flex-start !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .filter-section .d-flex::-webkit-scrollbar { display: none; }
+  .filter-btn { white-space: nowrap; flex-shrink: 0; }
+
+  .feature-item { padding: 16px; }
+  .feature-icon { font-size: 28.8px; }
+
+  .cart-footer { padding: 16px; }
+
+  .navbar .navbar-brand { font-size: 24px; }
+}
+
+@media (max-width: 576px) {
+  /* Carousel */
+  .hero-carousel { height: 240px; }
+  .carousel-btn { width: 36px; height: 36px; font-size: 14.4px; }
+  .carousel-content h1 { font-size: 20.8px; }
+  .carousel-content .btn-lego { padding: 6px 14px; font-size: 12.8px; }
+
+  .product-card .card-img-top { height: 130px; padding: 8px; }
+  .product-card .card-body    { padding: 11.2px; }
+  .product-category           { font-size: 10.4px; }
+  .product-card h5            { font-size: 12.8px; }
+
+  .cart-item { gap: 9.6px; padding: 11.2px; }
+  .cart-item img { width: 55px; height: 55px; }
+  .cart-item-name { font-size: 12.5px; }
+
+  .cart-badge { font-size: 9.6px; }
+
+  footer .row > div { text-align: center; }
+
+  .toast-container-custom { bottom: 16px; right: 16px; left: 16px; }
+  .toast-custom { max-width: 100%; }
+
+  .form-section { padding: 19.2px; }
+
+  .btn-lego { width: 100%; justify-content: center; }
+  .btn-lego + .btn-lego { margin-top: 8px; }
+
+  section.py-5 { padding: 32px 0 !important; }
+}
+
+body { overflow-x: hidden; }
+
+@media (hover: none) {
+  .btn-lego, .btn-add-cart, .filter-btn,
+  .carousel-btn, .qty-btn { min-height: 44px; }
+}
+
+.cart-badge--hidden {
+  display: none !important;
+}

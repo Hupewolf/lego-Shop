@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ Sơ Của Tôi — LEGO Shop</title>
+    <link rel="icon" type="image/png" href="images/lego.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"> LEGO Shop</a>
+        <div class="d-flex gap-3">
+            <a href="../index.html" class="btn-lego btn-lego-yellow btn-cart-nav">← Trang chủ</a>
+            <button class="btn-lego btn-logout" onclick="logout()"> Đăng xuất</button>
+        </div>
+    </div>
+</nav>
+
+<div id="pageLoading" class="loading-spinner page-loading">
+    <div class="spinner-lego"></div>
+</div>
+
+<div id="pageContent" class="page-content--hidden">
+    <div class="page-header page-header--blue">
+        <h1 class="page-header__title"> Hồ Sơ Của Tôi</h1>
+    </div>
+
+    <div class="container py-5">
+        <div class="row g-4">
+
+            <div class="col-md-5">
+                <div class="profile-card">
+                    <div class="profile-banner">
+                        <img src="" alt="Avatar" class="profile-avatar" id="profileAvatar" onerror="this.src='https://api.dicebear.com/7.x/fun-emoji/svg?seed=default'">
+                    </div>
+
+                    <div class="profile-body">
+                        <div class="profile-name mb-1" id="profileName"></div>
+                        <p class="profile-email" id="profileEmail"></p>
+                        <p class="profile-phone" id="profilePhone"></p>
+
+                        <hr class="profile-divider">
+
+                        <h5 class="profile-section-title"> Cập Nhật Thông Tin</h5>
+                        <form id="profileForm" novalidate>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold"> Họ và tên</label>
+                                <input type="text" class="form-control" id="editName">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold"> Số điện thoại</label>
+                                <input type="tel" class="form-control" id="editPhone">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold"> URL Avatar</label>
+                                <input type="text" class="form-control" id="editAvatar"
+                                       placeholder="https://...">
+                                <div class="invalid-feedback"></div>
+                                <p class="hint-text">Nhập URL ảnh hợp lệ (.jpg, .png, .gif, .svg)</p>
+                            </div>
+
+                            <button type="submit" class="btn-lego w-100 btn-save-profile">
+                                 Lưu Thay Đổi
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột phải: lịch sử đơn hàng -->
+            <div class="col-md-7">
+                <div class="form-section">
+                    <h5 class="orders-section-title"> Lịch Sử Đơn Hàng</h5>
+
+                    <div id="ordersLoading" class="loading-spinner orders-loading">
+                        <div class="spinner-lego spinner-sm"></div>
+                    </div>
+
+                    <div id="ordersList"></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/profile.js"></script>
+
+</body>
+</html>

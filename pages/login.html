@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập — LEGO Shop</title>
+    <link rel="icon" type="image/png" href="images/lego.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body class="auth-page-body">
+
+<nav class="navbar">
+    <a class="navbar-brand" href="../index.html"><img src="../images/lego.png" class="icon"> LEGO Shop</a>
+    <a href="../index.html" class="nav-back-link">← Về trang chủ</a>
+</nav>
+
+<div class="auth-wrapper">
+    <div class="auth-card">
+
+        <div class="auth-header">
+            <div class="logo"><img src="../images/lego.png" class="icon"> LEGO Shop</div>
+            <p class="tagline">Thế giới đồ chơi tuyệt vời!</p>
+        </div>
+
+        <div class="auth-tabs">
+            <button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">
+                <img src="../images/key.png" class="icon"> Đăng Nhập
+            </button>
+            <button class="auth-tab" id="tabRegister" onclick="switchTab('register')">
+                <img src="../images/form.png" class="icon"> Đăng Ký
+            </button>
+        </div>
+
+        <div class="auth-body">
+
+            <div class="form-panel active" id="panelLogin">
+                <form id="loginForm" novalidate>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/letter.png" class="icon"> Email</label>
+                        <input type="email" class="form-control" id="loginEmail"
+                               placeholder="example@email.com">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/lock.png" class="icon"> Mật khẩu</label>
+                        <div class="password-wrapper">
+                            <input type="password" class="form-control pw-input" id="loginPassword"
+                                   placeholder="Nhập mật khẩu">
+                            <button type="button" class="btn-toggle-pw" onclick="togglePw('loginPassword', this)">
+                                <img src="../images/eye.png" class="icon">
+                            </button>
+                        </div>
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div id="loginError" class="alert alert-danger d-none fw-bold login-error-box"></div>
+
+                    <button type="submit" class="btn-lego w-100 btn-submit-auth">
+                        <img src="../images/rocket.png" class="icon"> Đăng Nhập
+                    </button>
+
+                    <p class="text-center mt-3 auth-demo-hint">
+                        Thử: <code>user@lego.com</code> / <code>User@123</code>
+                    </p>
+                </form>
+            </div>
+
+            <div class="form-panel" id="panelRegister">
+                <form id="registerForm" novalidate>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/user.png" class="icon"> Họ và tên</label>
+                        <input type="text" class="form-control" id="regName"
+                               placeholder="Nguyễn Văn A">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/letter.png" class="icon"> Email</label>
+                        <input type="email" class="form-control" id="regEmail"
+                               placeholder="example@email.com">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/phone.png" class="icon"> Số điện thoại</label>
+                        <input type="tel" class="form-control" id="regPhone"
+                               placeholder="0901234567">
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/lock.png" class="icon"> Mật khẩu</label>
+                        <div class="password-wrapper">
+                            <input type="password" class="form-control pw-input" id="regPassword"
+                                   placeholder="Tối thiểu 8 ký tự">
+                            <button type="button" class="btn-toggle-pw" onclick="togglePw('regPassword', this)">
+                                <img src="../images/eye.png" class="icon">
+                            </button>
+                        </div>
+                        <p class="hint-text">Cần có: chữ hoa, chữ thường, số và ký tự đặc biệt (@$!%*?&)</p>
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold"><img src="../images/lock.png" class="icon"> Xác nhận mật khẩu</label>
+                        <div class="password-wrapper">
+                            <input type="password" class="form-control pw-input" id="regConfirm"
+                                   placeholder="Nhập lại mật khẩu">
+                            <button type="button" class="btn-toggle-pw" onclick="togglePw('regConfirm', this)">
+                                <img src="../images/eye.png" class="icon">
+                            </button>
+                        </div>
+                        <div class="invalid-feedback"></div>
+                    </div>
+
+                    <div id="registerError" class="alert alert-danger d-none fw-bold login-error-box"></div>
+
+                    <button type="submit" class="btn-lego w-100 btn-submit-auth">
+                        <img src="../images/stars.png" class="icon"> Tạo Tài Khoản
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/login.js"></script>
+
+</body>
+</html>

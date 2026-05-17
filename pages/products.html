@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Sản Phẩm — LEGO Shop</title>
+    <link rel="icon" type="image/png" href="images/lego.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"> LEGO Shop</a>
+
+        <button class="navbar-toggler navbar-toggler-custom" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+            ☰
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav me-auto gap-1">
+                <li class="nav-item"><a class="nav-link" href="../index.html"> Trang Chủ</a></li>
+                <li class="nav-item"><a class="nav-link active" href="products.html"> Sản Phẩm</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"> Liên Hệ</a></li>
+                <li class="nav-item"><a class="nav-link" href="consult.html"> Tư Vấn</a></li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3">
+                <button class="btn-lego btn-lego-yellow btn-cart-nav" onclick="openCart()">
+                     Giỏ <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <div id="navUserSection"></div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header page-header--blue">
+    <h1 class="page-header__title"> Tất Cả Sản Phẩm</h1>
+    <p class="page-header__subtitle">Khám phá bộ sưu tập LEGO phong phú nhất Việt Nam</p>
+</div>
+
+<section class="filter-section">
+    <div class="container">
+        <div class="mb-3">
+            <input type="text" id="searchInput" class="form-control"
+                   placeholder=" Tìm kiếm sản phẩm (VD: City, Harry Potter...)">
+        </div>
+
+        <div class="d-flex flex-wrap gap-2 align-items-center justify-content-between">
+            <div class="d-flex flex-wrap gap-2" id="filterButtons">
+                <button class="filter-btn active" data-category="all"> Tất cả</button>
+                <button class="filter-btn" data-category="City"> City</button>
+                <button class="filter-btn" data-category="Technic"> Technic</button>
+                <button class="filter-btn" data-category="Harry Potter"> Harry Potter</button>
+                <button class="filter-btn" data-category="Star Wars"> Star Wars</button>
+                <button class="filter-btn" data-category="Creator"> Creator</button>
+                <button class="filter-btn" data-category="Minecraft"> Minecraft</button>
+                <button class="filter-btn" data-category="Duplo"> Duplo</button>
+                <button class="filter-btn" data-category="Ninjago"> Ninjago</button>
+            </div>
+
+            <select class="form-select sort-select" id="sortSelect">
+                <option value="default">Sắp xếp theo...</option>
+                <option value="price-asc">Giá: Thấp → Cao</option>
+                <option value="price-desc">Giá: Cao → Thấp</option>
+                <option value="rating">Đánh giá cao nhất</option>
+                <option value="pieces">Nhiều mảnh nhất</option>
+            </select>
+        </div>
+
+        <p class="result-count mt-2 mb-0" id="resultCount"></p>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div id="productsLoading" class="loading-spinner">
+            <div class="spinner-lego"></div>
+            <p class="loading-text">Đang tải sản phẩm...</p>
+        </div>
+        <div class="row" id="productsGrid"></div>
+    </div>
+</section>
+
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h5>🛒 Giỏ Hàng</h5>
+        <button class="btn-close-cart" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Tổng:</span>
+            <span id="cartTotal">0 ₫</span>
+        </div>
+        <button class="btn-checkout" onclick="checkout()"> Đặt Hàng</button>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/cart.js"></script>
+<script src="../js/products.js"></script>
+
+</body>
+</html>

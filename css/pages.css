@@ -1,0 +1,648 @@
+
+.navbar-toggler-custom {
+    border: 2px solid rgba(255, 255, 255, 0.5) !important;
+    color: white !important;
+    background: transparent !important;
+    padding: 6px 12px;
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    border-radius: 6px;
+    /* Đảm bảo không bị Bootstrap override */
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-custom:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.navbar-toggler-custom:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.page-header {
+    padding: 48px 0;
+    border-bottom: 4px solid var(--lego-dark);
+    text-align: center;
+    color: white;
+}
+
+.page-header--blue   { background: var(--lego-blue); }
+.page-header--green  { background: var(--lego-green); }
+.page-header--orange { background: var(--lego-orange); }
+
+.page-header__title {
+    font-family: var(--font-display);
+    font-size: 40px;
+    text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+    margin-bottom: 8px;
+}
+
+.page-header__subtitle {
+    font-weight: 600;
+    opacity: 0.85;
+    margin: 0;
+}
+
+.btn-cart-nav {
+    padding: 8px 16px;
+    font-size: 14.4px;
+}
+
+.btn-view-all {
+    padding: 8px 20px;
+    font-size: 13.6px;
+}
+
+.loading-text {
+    font-weight: 700;
+    color: #888;
+}
+
+.sort-select {
+    width: 200px;
+    border: 3px solid var(--lego-dark);
+    border-radius: 10px;
+    font-weight: 700;
+    font-family: var(--font-main);
+}
+
+.result-count {
+    font-weight: 700;
+    color: #888;
+    font-size: 13.6px;
+}
+
+.footer-desc {
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 600;
+    font-size: 14.4px;
+    line-height: 1.7;
+}
+
+.social-icon {
+    font-size: 28.8px;
+}
+
+.footer-contact {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 12.8px;
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+.slide-city     { background: linear-gradient(135deg, #1a1a2e, #006CB7); }
+.slide-harry    { background: linear-gradient(135deg, #2d1b69, #7b1fa2); }
+.slide-starwars { background: linear-gradient(135deg, #0d1117, #333); }
+
+.btn-nav-user {
+    padding: 8px 16px;
+    font-size: 14.4px;
+}
+
+.hint-text {
+    font-size: 12px;
+    color: #aaa;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.auth-demo-hint {
+    font-size: 13.6px;
+    font-weight: 700;
+    color: #888;
+}
+
+.detail-img-box {
+    background: var(--lego-white);
+    border: 4px solid var(--lego-dark);
+    border-radius: var(--radius);
+    padding: 32px;
+    box-shadow: var(--shadow-hard);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+}
+
+.detail-img-box img {
+    max-height: 320px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.detail-img-box img:hover {
+    transform: scale(1.05);
+}
+
+.detail-info {
+    background: var(--lego-white);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius);
+    padding: 32px;
+    box-shadow: var(--shadow-hard);
+}
+
+.detail-price {
+    font-family: var(--font-display);
+    font-size: 40px;
+    color: var(--lego-red);
+}
+
+.spec-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--lego-yellow);
+    border: 2px solid var(--lego-dark);
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: 800;
+    font-size: 13.6px;
+}
+
+.detail-desc {
+    font-weight: 600;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+.detail-rating-text {
+    font-weight: 800;
+    color: #555;
+}
+
+.stock-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+}
+
+.stock-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--lego-green);
+}
+
+.stock-dot.low { background: var(--lego-orange); }
+.stock-dot.out { background: var(--lego-red); }
+
+.breadcrumb-nav {
+    font-weight: 600;
+    font-size: 13.6px;
+    color: #888;
+}
+
+.breadcrumb-link {
+    color: var(--lego-red);
+}
+
+.profile-card {
+    background: var(--lego-white);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-hard);
+    overflow: hidden;
+}
+
+.profile-banner {
+    background: linear-gradient(135deg, var(--lego-red), var(--lego-blue));
+    height: 140px;
+    position: relative;
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid var(--lego-white);
+    box-shadow: 4px 4px 0 var(--lego-dark);
+    position: absolute;
+    bottom: -50px;
+    left: 32px;
+    background: var(--lego-gray);
+    object-fit: cover;
+}
+
+.profile-body {
+    padding: 64px 32px 32px;
+}
+
+.profile-name {
+    font-family: var(--font-display);
+    font-size: 28.8px;
+}
+
+.profile-email,
+.profile-phone {
+    color: #888;
+    font-weight: 600;
+    font-size: 14.4px;
+    margin-bottom: 4.8px;
+}
+
+.profile-divider {
+    border: 2px solid var(--lego-dark);
+    margin: 24px 0;
+}
+
+.profile-section-title {
+    font-family: var(--font-display);
+    margin-bottom: 16px;
+}
+
+.orders-section-title {
+    font-family: var(--font-display);
+    margin-bottom: 24px;
+}
+
+.order-card {
+    border: 2px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    margin-bottom: 12.8px;
+    background: var(--lego-gray);
+}
+
+.order-id {
+    font-size: 13.6px;
+}
+
+.order-date {
+    color: #888;
+    font-size: 12.8px;
+    margin-left: 8px;
+}
+
+.order-items-text {
+    font-size: 13.1px;
+    color: #555;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.order-total {
+    font-family: var(--font-display);
+    color: var(--lego-red);
+    font-size: 17.6px;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 2px 12px;
+    border-radius: 99px;
+    font-weight: 800;
+    font-size: 12.5px;
+    border: 2px solid var(--lego-dark);
+}
+
+.status-delivered  { background: #E8F5E9; color: var(--lego-green); }
+.status-processing { background: #FFF3E0; color: var(--lego-orange); }
+.status-cancelled  { background: #FFEBEE; color: var(--lego-red); }
+
+.info-card {
+    background: var(--lego-white);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-hard);
+    padding: 24px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.info-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    background: var(--lego-yellow);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-card p {
+    margin: 0;
+    font-size: 14.4px;
+    color: #555;
+    font-weight: 600;
+}
+
+.social-list {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+    font-size: 24px;
+}
+
+.char-counter {
+    font-size: 12.5px;
+    font-weight: 700;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.char-counter.ok  { color: var(--lego-green); }
+.char-counter.bad { color: var(--lego-red); }
+
+.contact-success-icon {
+    font-size: 80px;
+    margin-bottom: 16px;
+}
+
+.contact-section-title {
+    font-family: var(--font-display);
+    margin-bottom: 24px;
+}
+
+.min-char-hint {
+    color: #aaa;
+    font-weight: 600;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.time-slot {
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 13.6px;
+    cursor: pointer;
+    background: var(--lego-white);
+    transition: var(--transition);
+    user-select: none;
+}
+
+.time-slot:hover  { background: var(--lego-yellow); transform: translateY(-2px); }
+.time-slot.active { background: var(--lego-red); color: var(--lego-white); border-color: var(--lego-red); }
+.time-slot.taken  { background: var(--lego-gray); color: #aaa; cursor: not-allowed; border-style: dashed; }
+
+.step-badge {
+    width: 36px;
+    height: 36px;
+    background: var(--lego-red);
+    color: var(--lego-white);
+    border: 3px solid var(--lego-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 16px;
+    background: var(--lego-white);
+    border: 2px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    margin-bottom: 12.8px;
+}
+
+.step-item p {
+    margin: 0;
+    font-size: 13.6px;
+    color: #666;
+    font-weight: 600;
+}
+
+.working-hours-box {
+    background: var(--lego-yellow);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.working-hours-box p {
+    margin: 8px 0 0;
+    font-size: 13.6px;
+    font-weight: 600;
+}
+
+.booking-summary {
+    background: var(--lego-yellow);
+    border: 3px solid var(--lego-dark);
+    border-radius: var(--radius-sm);
+    padding: 16px;
+}
+
+.booking-summary-text {
+    font-weight: 700;
+    margin-left: 8px;
+}
+
+.time-error {
+    color: var(--lego-red);
+    font-size: 12.8px;
+    font-weight: 700;
+    display: none;
+    margin-top: 4px;
+}
+
+.consult-success-icon {
+    font-size: 80px;
+    margin-bottom: 16px;
+}
+
+.consult-section-title {
+    font-family: var(--font-display);
+    margin-bottom: 24px;
+}
+
+.admin-user-info {
+    font-weight: 700;
+    color: #555;
+    font-size: 14.4px;
+}
+
+.featured-badge {
+    font-size: 11.2px;
+    background: var(--lego-yellow);
+    border: 2px solid var(--lego-dark);
+    border-radius: 99px;
+    padding: 1px 8px;
+    font-weight: 900;
+    margin-left: 6px;
+}
+
+.stock-value {
+    font-weight: 800;
+}
+
+.stock-value.high   { color: var(--lego-green); }
+.stock-value.medium { color: var(--lego-orange); }
+.stock-value.out    { color: var(--lego-red); }
+
+.auth-page-body {
+    background: linear-gradient(135deg, var(--lego-red) 0%, var(--lego-blue) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+}
+
+.auth-card {
+    background: var(--lego-white);
+    border: 4px solid var(--lego-dark);
+    border-radius: var(--radius);
+    box-shadow: 10px 10px 0 var(--lego-dark);
+    width: 100%;
+    max-width: 460px;
+    overflow: hidden;
+}
+
+.auth-header {
+    background: var(--lego-yellow);
+    padding: 32px;
+    text-align: center;
+    border-bottom: 3px solid var(--lego-dark);
+}
+
+.auth-header .logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-display);
+    font-size: 40px;
+    color: var(--lego-dark);
+    text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.15);
+}
+
+.auth-header .logo .icon {
+    width: 42px;
+    height: 42px;
+}
+
+.auth-header .tagline {
+    font-weight: 700;
+    color: #555;
+    margin: 0;
+    font-size: 14.4px;
+}
+
+.auth-tabs {
+    display: flex;
+    border-bottom: 3px solid var(--lego-dark);
+}
+
+.auth-tab {
+    flex: 1;
+    padding: 16px;
+    text-align: center;
+    font-weight: 800;
+    cursor: pointer;
+    border: none;
+    background: var(--lego-gray);
+    color: #888;
+    transition: var(--transition);
+    font-family: var(--font-main);
+    font-size: 15.2px;
+}
+
+.auth-tab.active {
+    background: var(--lego-white);
+    color: var(--lego-red);
+    border-bottom: 3px solid var(--lego-red);
+}
+
+.auth-body {
+    padding: 32px;
+}
+
+.form-panel {
+    display: none;
+}
+
+.form-panel.active {
+    display: block;
+}
+
+.form-label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.form-label .icon {
+    width: 20px;
+    height: 20px;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.btn-toggle-pw {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 17.6px;
+    color: #888;
+}
+
+.breadcrumb-wrapper {
+    background: var(--lego-white);
+    padding: 16px 0;
+    border-bottom: 2px solid var(--lego-dark);
+}
+
+.detail-loading         { min-height: 60vh; }
+.detail-section--hidden { display: none; }
+.detail-name {
+    font-family: var(--font-display);
+    font-size: 29px;
+    margin: 13px 0;
+}
+.btn-detail-cart        { padding: 14px 32px; font-size: 18px; }
+.btn-detail-back        { padding: 14px 24px; font-size: 16px; }
+
+.page-loading           { min-height: 80vh; }
+.page-content--hidden   { display: none; }
+.btn-logout             { padding: 8px 16px; font-size: 14px; background: rgba(255,255,255,0.2); border-color: rgba(255,255,255,0.5); }
+.btn-save-profile       { padding: 12px; }
+.orders-loading         { padding: 32px; }
+.spinner-sm             { width: 40px; height: 40px; border-width: 4px; }
+
+.nav-back-link          { color: rgba(255,255,255,0.8); font-weight: 700; font-size: 14px; }
+.login-error-box        { border: 2px solid var(--lego-red); border-radius: 10px; }
+.pw-input               { padding-right: 40px; }
+.btn-submit-auth        { padding: 14px; font-size: 16px; margin-top: 8px; }
+
+.contact-success-title  { font-family: var(--font-display); color: var(--lego-green); }
+.contact-success-desc   { font-weight: 600; color: #555; }
+.btn-submit-contact     { padding: 14px; font-size: 16px; }
+
+.consult-success-title  { font-family: var(--font-display); color: var(--lego-green); }
+.consult-success-desc   { font-weight: 600; color: #555; }
+.btn-submit-consult     { padding: 14px; font-size: 16px; }

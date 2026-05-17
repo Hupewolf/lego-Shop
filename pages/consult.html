@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt Lịch Tư Vấn — LEGO Shop</title>
+    <link rel="icon" type="image/png" href="images/lego.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html"> LEGO Shop</a>
+
+        <button class="navbar-toggler navbar-toggler-custom" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu">
+            ☰
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav me-auto gap-1">
+                <li class="nav-item"><a class="nav-link" href="../index.html"> Trang Chủ</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html"> Sản Phẩm</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html"> Liên Hệ</a></li>
+                <li class="nav-item"><a class="nav-link active" href="consult.html"> Tư Vấn</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="page-header page-header--orange">
+    <h1 class="page-header__title"> Đặt Lịch Tư Vấn</h1>
+    <p class="page-header__subtitle">Chuyên gia LEGO sẽ giúp bạn chọn bộ phù hợp nhất!</p>
+</div>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+
+            <div class="col-md-4">
+                <h4 class="consult-section-title"> Quy Trình Tư Vấn</h4>
+
+                <div class="step-item">
+                    <div class="step-badge">1</div>
+                    <div>
+                        <strong>Điền thông tin</strong>
+                        <p>Cho chúng tôi biết bạn là ai và nhu cầu của bạn.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-badge">2</div>
+                    <div>
+                        <strong>Chọn ngày & giờ</strong>
+                        <p>Chọn thời gian thuận tiện, không được chọn ngày trong quá khứ.</p>
+                    </div>
+                </div>
+
+                <div class="step-item">
+                    <div class="step-badge">3</div>
+                    <div>
+                        <strong>Xác nhận & chờ</strong>
+                        <p>Chúng tôi sẽ gọi điện xác nhận trong vòng 1 giờ.</p>
+                    </div>
+                </div>
+
+                <div class="working-hours-box">
+                    <strong> Giờ làm việc:</strong>
+                    <p>Thứ 2 - Thứ 6: 8:00 - 20:00<br>Thứ 7 - CN: 9:00 - 18:00</p>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+
+                <div id="successMsg" class="d-none text-center py-5">
+                    <div class="consult-success-icon"></div>
+                    <h3 class="consult-success-title">Đặt lịch thành công!</h3>
+                    <p class="consult-success-desc" id="successDetail"></p>
+                    <button class="btn-lego mt-3" onclick="resetForm()">Đặt lịch khác</button>
+                </div>
+
+                <div class="form-section" id="consultFormSection">
+                    <h4 class="consult-section-title"> Thông Tin Đặt Lịch</h4>
+
+                    <form id="consultForm" novalidate>
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold"> Họ và tên *</label>
+                                <input type="text" class="form-control" id="csName"
+                                       placeholder="Nguyễn Văn A">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold"> Số điện thoại *</label>
+                                <input type="tel" class="form-control" id="csPhone"
+                                       placeholder="0901234567">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold"> Email</label>
+                                <input type="email" class="form-control" id="csEmail"
+                                       placeholder="example@email.com">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold"> Loại tư vấn *</label>
+                                <select class="form-select" id="csType">
+                                    <option value="">Chọn loại tư vấn...</option>
+                                    <option>Chọn bộ LEGO cho trẻ em</option>
+                                    <option>Bộ sưu tập người lớn</option>
+                                    <option>Mua làm quà tặng</option>
+                                    <option>Tư vấn LEGO Technic</option>
+                                    <option>Khác</option>
+                                </select>
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold"> Hình thức *</label>
+                                <select class="form-select" id="csMethod">
+                                    <option value="">Chọn hình thức...</option>
+                                    <option>Gọi điện thoại</option>
+                                    <option>Video call (Zalo/Meet)</option>
+                                    <option>Tư vấn tại cửa hàng</option>
+                                </select>
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">
+                                     Ngày tư vấn *
+                                    <span class="min-char-hint">(không được chọn quá khứ)</span>
+                                </label>
+                                <input type="date" class="form-control" id="csDate">
+                                <div class="invalid-feedback"></div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold"> Khung giờ *</label>
+                                <div class="time-grid mt-1" id="timeGrid">
+                                    <div class="time-slot" data-time="08:00">08:00</div>
+                                    <div class="time-slot" data-time="09:00">09:00</div>
+                                    <div class="time-slot" data-time="10:00">10:00</div>
+                                    <div class="time-slot taken" data-time="11:00">11:00 </div>
+                                    <div class="time-slot" data-time="13:00">13:00</div>
+                                    <div class="time-slot" data-time="14:00">14:00</div>
+                                    <div class="time-slot taken" data-time="15:00">15:00 </div>
+                                    <div class="time-slot" data-time="16:00">16:00</div>
+                                    <div class="time-slot" data-time="17:00">17:00</div>
+                                    <div class="time-slot" data-time="19:00">19:00</div>
+                                    <div class="time-slot" data-time="20:00">20:00</div>
+                                </div>
+                                <div class="time-error" id="timeError"> Vui lòng chọn khung giờ!</div>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label fw-bold"> Ghi chú thêm</label>
+                                <textarea class="form-control" id="csNote" rows="3"
+                                          placeholder="VD: Con tôi 8 tuổi, thích xe hơi và robot..."></textarea>
+                            </div>
+                        </div>
+
+                        <div id="bookingSummary" class="booking-summary d-none mt-3">
+                            <strong> Lịch đã chọn:</strong>
+                            <span class="booking-summary-text" id="summaryText"></span>
+                        </div>
+
+                        <button type="submit" class="btn-lego w-100 mt-4 btn-submit-consult">
+                             Xác Nhận Đặt Lịch
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/utils.js"></script>
+<script src="../js/consult.js"></script>
+
+</body>
+</html>

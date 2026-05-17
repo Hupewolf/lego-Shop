@@ -1,0 +1,211 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "LEGO City Police Station",
+      "category": "City",
+      "price": 1250000,
+      "pieces": 668,
+      "age": "6+",
+      "description": "Xây dựng đồn cảnh sát thành phố hoành tráng với xe tuần tra, phòng giam và nhiều chi tiết thú vị. Bộ LEGO City yêu thích của các bé!",
+      "image": "../images/60316-1.jpg",
+      "rating": 4.8,
+      "stock": 15,
+      "featured": true
+    },
+    {
+      "id": "2",
+      "name": "LEGO Technic Bugatti Chiron",
+      "category": "Technic",
+      "price": 4500000,
+      "pieces": 3599,
+      "age": "16+",
+      "description": "Siêu xe Bugatti Chiron huyền thoại với động cơ W16 hoạt động thực sự, hộp số 8 cấp và nhiều chi tiết kỹ thuật chính xác.",
+      "image": "../images/42083-1.jpg",
+      "rating": 5,
+      "stock": 5,
+      "featured": true
+    },
+    {
+      "id": "3",
+      "name": "LEGO Harry Potter Hogwarts Castle",
+      "category": "Harry Potter",
+      "price": 5200000,
+      "pieces": 6020,
+      "age": "16+",
+      "description": "Tòa lâu đài Hogwarts huyền thoại với hơn 6000 mảnh ghép, bao gồm các nhân vật minifigure đặc biệt và các địa điểm nổi tiếng trong phim.",
+      "image": "../images/71043-1.jpg",
+      "rating": 4.9,
+      "stock": 8,
+      "featured": true
+    },
+    {
+      "id": "4",
+      "name": "LEGO Star Wars Millennium Falcon",
+      "category": "Star Wars",
+      "price": 6800000,
+      "pieces": 7541,
+      "age": "16+",
+      "description": "Con tàu vũ trụ biểu tượng nhất trong lịch sử điện ảnh — Millennium Falcon với độ chi tiết đến từng góc cạnh, cabin lái và khoang hàng hóa.",
+      "image": "../images/75192-1.jpg",
+      "rating": 4.9,
+      "stock": 3,
+      "featured": false
+    },
+    {
+      "id": "5",
+      "name": "LEGO Creator Expert Eiffel Tower",
+      "category": "Creator",
+      "price": 3900000,
+      "pieces": 10001,
+      "age": "18+",
+      "description": "Tháp Eiffel huyền thoại tái hiện bằng hơn 10.000 mảnh ghép, cao 1.5 mét — biểu tượng kiến trúc Pháp trong bộ sưu tập của bạn.",
+      "image": "../images/10307-1.jpg",
+      "rating": 4.7,
+      "stock": 10,
+      "featured": true
+    },
+    {
+      "id": "6",
+      "name": "LEGO Minecraft The Nether Fortress",
+      "category": "Minecraft",
+      "price": 980000,
+      "pieces": 300,
+      "age": "8+",
+      "description": "Khám phá pháo đài Nether đáng sợ với Blaze, Wither Skeleton và nhiều vật phẩm đặc biệt trong thế giới Minecraft.",
+      "image": "../images/21122-1.jpg",
+      "rating": 4.5,
+      "stock": 20,
+      "featured": false
+    },
+    {
+      "id": "7",
+      "name": "LEGO Duplo My First Animal Train",
+      "category": "Duplo",
+      "price": 650000,
+      "pieces": 23,
+      "age": "1.5+",
+      "description": "Đoàn tàu động vật đáng yêu dành cho bé nhỏ với các con vật ngộ nghĩnh, dễ lắp ráp và an toàn tuyệt đối.",
+      "image": "../images/10954-1.jpg",
+      "rating": 4.6,
+      "stock": 30,
+      "featured": false
+    },
+    {
+      "id": "8",
+      "name": "LEGO Architecture Tokyo",
+      "category": "Architecture",
+      "price": 1150000,
+      "pieces": 547,
+      "age": "18+",
+      "description": "Thành phố Tokyo thu nhỏ với Tháp Tokyo, Asahi Beer Hall và nhiều công trình kiến trúc nổi tiếng của Nhật Bản.",
+      "image": "../images/21051-1.jpg",
+      "rating": 4.4,
+      "stock": 12,
+      "featured": false
+    },
+    {
+      "id": "9",
+      "name": "LEGO Friends Heartlake City Resort",
+      "category": "Friends",
+      "price": 1850000,
+      "pieces": 1017,
+      "age": "8+",
+      "description": "Khu nghỉ dưỡng sang trọng của thành phố Heartlake với hồ bơi, spa, nhà hàng và 5 nhân vật Friends yêu thích.",
+      "image": "../images/41347-1.jpg",
+      "rating": 4.3,
+      "stock": 7,
+      "featured": false
+    },
+    {
+      "id": "10",
+      "name": "LEGO Ninjago City Gardens",
+      "category": "Ninjago",
+      "price": 4200000,
+      "pieces": 5685,
+      "age": "16+",
+      "description": "Khu vườn thành phố Ninjago tuyệt đẹp với nhiều tầng, nhân vật và chi tiết kiến trúc lấy cảm hứng từ văn hóa Nhật Bản.",
+      "image": "../images/71741-1.jpg",
+      "rating": 4.8,
+      "stock": 6,
+      "featured": true
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin LEGO",
+      "email": "admin@lego.com",
+      "password": "Admin@123",
+      "phone": "0901234567",
+      "avatar": "https://api.dicebear.com/7.x/fun-emoji/svg?seed=admin",
+      "role": "admin",
+      "createdAt": "2024-01-01"
+    },
+    {
+      "id": "2",
+      "name": "Nguyễn Văn An",
+      "email": "user@lego.com",
+      "password": "User@123",
+      "phone": "0912345678",
+      "avatar": "https://api.dicebear.com/7.x/fun-emoji/svg?seed=user1",
+      "role": "user",
+      "createdAt": "2024-03-15"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 2,
+      "items": [
+        {
+          "productId": 1,
+          "name": "LEGO City Police Station",
+          "price": 1250000,
+          "quantity": 1
+        },
+        {
+          "productId": 6,
+          "name": "LEGO Minecraft The Nether Fortress",
+          "price": 980000,
+          "quantity": 2
+        }
+      ],
+      "total": 3210000,
+      "status": "delivered",
+      "createdAt": "2024-05-10"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "items": [
+        {
+          "productId": 3,
+          "name": "LEGO Harry Potter Hogwarts Castle",
+          "price": 5200000,
+          "quantity": 1
+        }
+      ],
+      "total": 5200000,
+      "status": "processing",
+      "createdAt": "2024-05-14"
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "productId": "1",
+          "name": "LEGO City Police Station",
+          "price": 1250000,
+          "quantity": 1
+        }
+      ],
+      "total": 1250000,
+      "status": "processing",
+      "createdAt": "2026-05-17",
+      "id": "oUx8vbNEBeA"
+    }
+  ],
+  "contacts": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
